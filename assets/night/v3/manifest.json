@@ -1,0 +1,2253 @@
+{
+  "version": "8996956048dc",
+  "release": "v3",
+  "base": "https://raw.githubusercontent.com/rezhubz/Library/main/assets/night/v3/",
+  "packs": [
+    {
+      "file": "ui/profile.bin",
+      "size": 1519682,
+      "sha256": "53e99b85aed71c6797c5f1e612acee5ec65afe50ba86173b916f4bf40bdf6e7a",
+      "files": [
+        {
+          "path": "profiles/nightfall_bw.png",
+          "size": 421156,
+          "sha256": "09b88220487abd2aa5e85289b7cbac4752f14360a38e80298fdb26af45c2cced"
+        },
+        {
+          "path": "profiles/nightfall.png",
+          "size": 915399,
+          "sha256": "160491cc35b39256713ff7f0f812ea9cecc65da9e1ad8b2d288a05a3a51993a2"
+        },
+        {
+          "path": "profiles/butterfly.png",
+          "size": 47282,
+          "sha256": "6312de45a76883837edcc1c84224f79d0544d4bd09112f077e35dc9f89973cbd"
+        },
+        {
+          "path": "profiles/halo.png",
+          "size": 135845,
+          "sha256": "4e779f3cf325178bf88b613946860bfdd7f13bfdb3ceef9ee9b729959ce586a7"
+        }
+      ],
+      "id": "profile"
+    },
+    {
+      "file": "ui/icons.bin",
+      "size": 263081,
+      "sha256": "4e44d1062a2c0dddc694722217448e0e61f12d8f8570299f2b94c59fbc374cf9",
+      "files": [
+        {
+          "path": "icons/activity.png",
+          "size": 1764,
+          "sha256": "3d571f90e92f78a9b9a9d1d423a24cd92feca2e441e49509b87e63397d31613d"
+        },
+        {
+          "path": "icons/alert-triangle.png",
+          "size": 1881,
+          "sha256": "495e332ea2ca2e051bdbbb2ff9c1abd8bf9cd3bdcb1bde4b47b64efb326ac520"
+        },
+        {
+          "path": "icons/arrow-up-down.png",
+          "size": 1338,
+          "sha256": "9085b70132f2e7c198f98e1878c0a3474621a41d1903d86d2a29bcfd98f318c1"
+        },
+        {
+          "path": "icons/axe.png",
+          "size": 1598,
+          "sha256": "ab2aae5ce0b11d8cfe184f8f1fee3fafda03935c86db53bd1118200ec083722c"
+        },
+        {
+          "path": "icons/backpack.png",
+          "size": 1891,
+          "sha256": "7244ccb1e664a81cfdc83f11dbf2b36f6eca3046b832895d50addb50071b32d6"
+        },
+        {
+          "path": "icons/battery-charging.png",
+          "size": 1823,
+          "sha256": "dc92df80bcf048ce72bafdb62a9b677682d6fb77d877a4a93e2bc1806e9b2f93"
+        },
+        {
+          "path": "icons/bell.png",
+          "size": 1830,
+          "sha256": "13e174c0f193169228342829fe956268525955b0808a2e075f4c87e31cec6a4d"
+        },
+        {
+          "path": "icons/bone.png",
+          "size": 1790,
+          "sha256": "c25ce4b0ed7852e5ded76b2b55a8cc874c489d203be1a575b3ea6f3946931130"
+        },
+        {
+          "path": "icons/bot.png",
+          "size": 1416,
+          "sha256": "46c4559775dceb6ca0ee2225e8aeec7d5089628e600d02850c06e696f4706873"
+        },
+        {
+          "path": "icons/box.png",
+          "size": 1871,
+          "sha256": "d178ef38799ee154e661ca4b8bb8d0fe9a9133b024b4e59f52fccb2629e0eac8"
+        },
+        {
+          "path": "icons/bug.png",
+          "size": 2613,
+          "sha256": "1179f3752e8d55adf1ce9ff8d28c85687f96266bddce7ee086c5b169c8f376f0"
+        },
+        {
+          "path": "icons/camera.png",
+          "size": 1891,
+          "sha256": "2b1617387094d4e71519620d244cd266f2e9aebd553876b6d06976ea27f5af4e"
+        },
+        {
+          "path": "icons/campfire.png",
+          "size": 2254,
+          "sha256": "e5f8eceab16fcf2058fa4230d4999b07f02ff1717480834b55c76bfd299a1c97"
+        },
+        {
+          "path": "icons/check-check.png",
+          "size": 984,
+          "sha256": "7fef70fec04a05bd8410627f2c1eaa6476d93a8955c4f51e984d0def891c396c"
+        },
+        {
+          "path": "icons/check-circle-2.png",
+          "size": 2358,
+          "sha256": "675ad9da9887190056bc7731887acbd2f28e6bed73ce8c663bce1748450a173c"
+        },
+        {
+          "path": "icons/check.png",
+          "size": 685,
+          "sha256": "7a25610393aafeabc4c73c7ba46d54d68224faf4179cff9a37e49c2974b16b14"
+        },
+        {
+          "path": "icons/chevron-down.png",
+          "size": 644,
+          "sha256": "cef394b4e91a38f8df231dfa86340427579490977e9e7c84a64eed0039d04bd4"
+        },
+        {
+          "path": "icons/chevron-right.png",
+          "size": 641,
+          "sha256": "ec6d8d8d096678c3c472932f079349c5dff155340d51a51da2321e2f04473d20"
+        },
+        {
+          "path": "icons/circle-check.png",
+          "size": 2358,
+          "sha256": "675ad9da9887190056bc7731887acbd2f28e6bed73ce8c663bce1748450a173c"
+        },
+        {
+          "path": "icons/circle-help.png",
+          "size": 2641,
+          "sha256": "74591f9afefe40e3a61a4ad105663f4dd76eb322fc382d28adbf420181f97739"
+        },
+        {
+          "path": "icons/circle-x.png",
+          "size": 2460,
+          "sha256": "6c05cccf69485caf8884ccee39b9201cd07bbfda1cbd39c6d9b77aa414e07867"
+        },
+        {
+          "path": "icons/clock.png",
+          "size": 2416,
+          "sha256": "7bf978aea6a5e86a16fe10db92bb5cd94bf8ce642a1ce57d37d70a2d9d87e102"
+        },
+        {
+          "path": "icons/coins.png",
+          "size": 2568,
+          "sha256": "9798d88ab4ccc7a849936b1512f6b4795f9a6429af01b47060d746ed3bc384e1"
+        },
+        {
+          "path": "icons/compass.png",
+          "size": 2560,
+          "sha256": "f5382b4c5e688fbbeb7e6ce10b7d6f54862dac21036fd71b9c55e5011a3e48f5"
+        },
+        {
+          "path": "icons/copy.png",
+          "size": 1342,
+          "sha256": "78a7c466500def03201148eeaf4ff04fa7164b86505cccb65c8a80b98a913841"
+        },
+        {
+          "path": "icons/cpu.png",
+          "size": 2306,
+          "sha256": "70194476c4c6656d3d3d43c0c2bcaec7bb07dc72b303b1451c78e91200acf1b1"
+        },
+        {
+          "path": "icons/crosshair.png",
+          "size": 2374,
+          "sha256": "2dc4f37ece45739b0a4f72838e56d5d50ac35b78a5f6fb0f691eef69cfa5d235"
+        },
+        {
+          "path": "icons/crown.png",
+          "size": 2078,
+          "sha256": "4ce5ca3ee05d8b4c9be9a136a39ff268906aa7aaeb30c3afff3168278df16e72"
+        },
+        {
+          "path": "icons/disc-3.png",
+          "size": 2796,
+          "sha256": "f89ce1451a244562b4725f31d9b6cdc5e1552b84d592eb8e0c055d672aefd757"
+        },
+        {
+          "path": "icons/disc.png",
+          "size": 2472,
+          "sha256": "5aabc86618f39651a6772ba47d7b0578a5abec55561c307789409b3ed1218365"
+        },
+        {
+          "path": "icons/discord.png",
+          "size": 1679,
+          "sha256": "ba0261e59d18e2872cbd6e735c1f65f351fa676d62c4712798e630c074b552ed"
+        },
+        {
+          "path": "icons/download.png",
+          "size": 1167,
+          "sha256": "a69080445099fe924c738c02eee622948edaaca9f1082e97bb084ac17d68d863"
+        },
+        {
+          "path": "icons/eye-off.png",
+          "size": 2046,
+          "sha256": "f3a04eb3a46f658173a20a89739f3bc9655313fc5f087e83c205a031f7c1f9e4"
+        },
+        {
+          "path": "icons/eye.png",
+          "size": 2078,
+          "sha256": "16b086c0452ff67ec606ae6da43d14f3e12aaf4338ef640d8134da99672c88fd"
+        },
+        {
+          "path": "icons/fast-forward.png",
+          "size": 1512,
+          "sha256": "e208968b9c2b80c31cbb73debcf1b064d595fb6843706b07b6ba85f32f241b26"
+        },
+        {
+          "path": "icons/feather.png",
+          "size": 1992,
+          "sha256": "9e862bfdcaaba6783eeffa7b94329f52acd02ac996428da3d576cb72cc15ff04"
+        },
+        {
+          "path": "icons/file-text.png",
+          "size": 1596,
+          "sha256": "2eff4f496ea4c8198b84bcb421ee8d5c3d50bd31b0325105540d6f2bf177f174"
+        },
+        {
+          "path": "icons/film.png",
+          "size": 1297,
+          "sha256": "2f8dd4724608e57837e7ac21359e66a0f9399c66972ade6069cd52291d94b688"
+        },
+        {
+          "path": "icons/fish.png",
+          "size": 2799,
+          "sha256": "9e4f55011c6908be298be643df7213d95f197f585bb2be50d47066899350a22f"
+        },
+        {
+          "path": "icons/flame-kindling.png",
+          "size": 2041,
+          "sha256": "3eb662e2279aec7aec947e142d264a8f8663633c77ed2226c1014f8f12f5ac63"
+        },
+        {
+          "path": "icons/flame.png",
+          "size": 2046,
+          "sha256": "8bd2e4cec87fa1c33b5e7948ed333ba46b997463f76d311ef94f8d25cfdc51c3"
+        },
+        {
+          "path": "icons/flashlight.png",
+          "size": 1391,
+          "sha256": "b42b18c0b1f3795b21d9351c7aa42941a431a0fe20240b51bd3feeffecb2e707"
+        },
+        {
+          "path": "icons/folder.png",
+          "size": 1122,
+          "sha256": "81a82a4b793c30c7195f2757bb1cae99937456fd29a7982de9af9868a1ef537a"
+        },
+        {
+          "path": "icons/footprints.png",
+          "size": 2570,
+          "sha256": "4780144cf0975300713dd80a6df12debe81cd49ae7cc7423072ad3642b04c898"
+        },
+        {
+          "path": "icons/gamepad-2.png",
+          "size": 2245,
+          "sha256": "59a3ec1b8d7e5e2d127baaf1a11dca296b2645ac9ac07eaeece5f5b55b3d27c8"
+        },
+        {
+          "path": "icons/gauge.png",
+          "size": 1852,
+          "sha256": "faad7ac5f8c95b747f693309a9d749026b4123d91c0804260c0bb4c89ce62d1f"
+        },
+        {
+          "path": "icons/gem.png",
+          "size": 2382,
+          "sha256": "59cd8599e22b0052a229abef7c7b91592418207f9cfd5d4ce8842325d6b2a53a"
+        },
+        {
+          "path": "icons/ghost.png",
+          "size": 1951,
+          "sha256": "1ddc5a76008b7056cef95a76e21e5d2763fcc8c42f3038b134e16c10dec698a7"
+        },
+        {
+          "path": "icons/globe.png",
+          "size": 2785,
+          "sha256": "3c1e8964be040ab6f4a11cf0d1a521409d9796273809ea6a948eed4d315d9e3c"
+        },
+        {
+          "path": "icons/hammer.png",
+          "size": 1651,
+          "sha256": "11f99756758107449b0f9d25386c84853cd0328c1cb267af18f481a627595c38"
+        },
+        {
+          "path": "icons/heart-handshake.png",
+          "size": 2419,
+          "sha256": "e407487e02d9e16dc3c0c54e058dbe00c4796df8972feba1419d198cfd5cbd52"
+        },
+        {
+          "path": "icons/heart-pulse.png",
+          "size": 2406,
+          "sha256": "7221b79b34b3ccb9d6b71d260f49358740c977d6863760f0b51447c3e2c947fd"
+        },
+        {
+          "path": "icons/heart.png",
+          "size": 2021,
+          "sha256": "27b0fba3ecbc0f928d8b3eb4ca5201ed4930149711b133ec4cafcecc53c382ff"
+        },
+        {
+          "path": "icons/home.png",
+          "size": 1612,
+          "sha256": "b79d60ea7bd26bd51ad64a0def4e30ef4c18d62d77e40e3df4d129d9be21a436"
+        },
+        {
+          "path": "icons/house.png",
+          "size": 1612,
+          "sha256": "b79d60ea7bd26bd51ad64a0def4e30ef4c18d62d77e40e3df4d129d9be21a436"
+        },
+        {
+          "path": "icons/image.png",
+          "size": 1699,
+          "sha256": "c9f6e35654f25ca0e06c4539bd21b0b1ded37c87cedc353617abdbc84ab21118"
+        },
+        {
+          "path": "icons/info.png",
+          "size": 2303,
+          "sha256": "3f8becc7985ef129bfcfbb5cd6fadbbaa68ce1505c0d689b1c6607ca62cac788"
+        },
+        {
+          "path": "icons/key.png",
+          "size": 2018,
+          "sha256": "643e7b3e60b7b0c4da50d23084e1412cc0b35cfff18e993bd463a4c916c644de"
+        },
+        {
+          "path": "icons/languages.png",
+          "size": 1858,
+          "sha256": "94b99696d4ef956dd4683e83e3ae3f3beacbe486fb4b0c43c23aa98f08f8247b"
+        },
+        {
+          "path": "icons/layers.png",
+          "size": 2315,
+          "sha256": "a8d7c11c06a7010ac987ef129af3121142453c2709bfcaec12caf5ff975046eb"
+        },
+        {
+          "path": "icons/layout-grid.png",
+          "size": 1672,
+          "sha256": "06e8341787f2c1648a53dc0ffde086c803d4d18df202571ec0dcca7247a3f36e"
+        },
+        {
+          "path": "icons/link.png",
+          "size": 1906,
+          "sha256": "c5d33206d950838479f5e913c3c83009fb7febb3446257e2b920845f2c861fac"
+        },
+        {
+          "path": "icons/list.png",
+          "size": 971,
+          "sha256": "400c7da86a1be893c790cd0fb937397e6c81fb1f3ed33689760489ee4fd1ac22"
+        },
+        {
+          "path": "icons/locate-fixed.png",
+          "size": 2330,
+          "sha256": "fb8e9f8bf4b40ff0ce559a39b2870fef827c69e1076c02aded566f5bb356e8a6"
+        },
+        {
+          "path": "icons/lock.png",
+          "size": 1478,
+          "sha256": "0cc2b18e43a3d26123cd035e3de6b2b962a5ebbf6ace4844ffb0a2863617de59"
+        },
+        {
+          "path": "icons/log-in.png",
+          "size": 1198,
+          "sha256": "25baf6962badc03cd59289249b72bf11ab15ca89a67281ea058b1eb383e7e94d"
+        },
+        {
+          "path": "icons/magnet.png",
+          "size": 2112,
+          "sha256": "fef67ff02c388d63da6489731d4845d4ef094a5394b992dafcc36c6954dc2bca"
+        },
+        {
+          "path": "icons/map-pin.png",
+          "size": 2380,
+          "sha256": "d2c299f6b23569fe9f6b67cca6fe1e1173c3d04032ce221e05bd2cdc6dc5ca52"
+        },
+        {
+          "path": "icons/map.png",
+          "size": 1371,
+          "sha256": "d9559b137347baf4538bcaf26bac0c85f1cb14659197eb0fa2fce595f7cde357"
+        },
+        {
+          "path": "icons/maximize-2.png",
+          "size": 1145,
+          "sha256": "5ab9e2ecaf2ed461e1d2f9c3cdb8753463caaa9cec42e205adc4c5eb8d3c3e69"
+        },
+        {
+          "path": "icons/message-square.png",
+          "size": 966,
+          "sha256": "cc71acf0380e0b99b4e37244a13cbb69d9556f60d525095a6ec467d0cf8ec54e"
+        },
+        {
+          "path": "icons/minimize-2.png",
+          "size": 1161,
+          "sha256": "cc0a5af1fe9d10c79b43063caf29803b37accb2bea20717142914ce7d3972ff2"
+        },
+        {
+          "path": "icons/minus.png",
+          "size": 378,
+          "sha256": "1527f297807e7c227639f0d1694b544b7e7564a09f1e5548004c55dd707d1ef7"
+        },
+        {
+          "path": "icons/mountain.png",
+          "size": 1976,
+          "sha256": "fc89bc0ce45c76648cb79ad81704a0d47e1b7acd886030a14030c2659123742b"
+        },
+        {
+          "path": "icons/music-2.png",
+          "size": 1425,
+          "sha256": "4fadbf9c9d8fa73844ea917b39fd5b974563d7981e09c485e68769bc032901c0"
+        },
+        {
+          "path": "icons/music.png",
+          "size": 1743,
+          "sha256": "0722194610530b467d0d393fea215729f8899d47f1bbd88f6dfcbb3d775bfe83"
+        },
+        {
+          "path": "icons/package.png",
+          "size": 2018,
+          "sha256": "442d657ab3339f4966c667a74f9246f2a7231e5844a0087c358f504fad8edf0f"
+        },
+        {
+          "path": "icons/paintbrush.png",
+          "size": 2123,
+          "sha256": "697c0de59e8ca30e1bc2126f4705386c98ec8f6cf53bf0698034ee421b539440"
+        },
+        {
+          "path": "icons/palette.png",
+          "size": 2689,
+          "sha256": "5aad575cdbba8ba635f3e9e631bdb4e0184ea98d944e79cabf7515390634478e"
+        },
+        {
+          "path": "icons/pause.png",
+          "size": 706,
+          "sha256": "a955f7901d33bf7b7fe2ceeffe00dc7dfcf6fd585f4aa2a2990a02cc1d0c4c3d"
+        },
+        {
+          "path": "icons/pickaxe.png",
+          "size": 2239,
+          "sha256": "79eb578ceb2b46167330a539f66bde8920408ebf35bab5e03f1982011392dc03"
+        },
+        {
+          "path": "icons/play.png",
+          "size": 1722,
+          "sha256": "00dcc184c10ff34fd49ca8ab6c60aab6487300f4f6dd8d6d132ab0e5b421698f"
+        },
+        {
+          "path": "icons/radar.png",
+          "size": 3107,
+          "sha256": "0cb767355259c92bb030bfbaa7bafaa4aab0a872bb8f064600ce075ad861a712"
+        },
+        {
+          "path": "icons/radio.png",
+          "size": 2400,
+          "sha256": "1b04de54499027dcccaf9b638dbe95ec59174e238ea500d778d154b1bf44660f"
+        },
+        {
+          "path": "icons/refresh-cw.png",
+          "size": 2271,
+          "sha256": "5ebb7662c714a575802b6867c03d274b0aa0011bf0a443ae644db6c58b3efe42"
+        },
+        {
+          "path": "icons/repeat.png",
+          "size": 1635,
+          "sha256": "087bf7613607c6e9a39bba5c21e1a7ebd807a5b093d3b0edd70a032d132cbe04"
+        },
+        {
+          "path": "icons/roblox.png",
+          "size": 1490,
+          "sha256": "0b20e06b697fa8c54acb454faec6ceeaf2054b47a837d2361c7479efd4d620a5"
+        },
+        {
+          "path": "icons/rotate-ccw.png",
+          "size": 2139,
+          "sha256": "64ba59021d7f7633e0215d2fb5fdf867aa545efbf1b4b9ad025136b859be1ef1"
+        },
+        {
+          "path": "icons/scan-eye.png",
+          "size": 2490,
+          "sha256": "589834419a49146871561081dbe4225b004c1186aeb0e75e1b5b4164a0cdbb27"
+        },
+        {
+          "path": "icons/scroll-text.png",
+          "size": 1666,
+          "sha256": "a8732f22edfb2272ca7ea821157ae18fa7a30b71762ca2519c9564b591c8d3e5"
+        },
+        {
+          "path": "icons/scroll.png",
+          "size": 1352,
+          "sha256": "bcbbc6b074809aca1857d8ec844244fea59b9a83e2008d33738529bc62680f65"
+        },
+        {
+          "path": "icons/search.png",
+          "size": 1895,
+          "sha256": "d2ed184a834ad203189274431d9b9b7e4e9e3926bd9b18eb26d87e303979b4ca"
+        },
+        {
+          "path": "icons/send.png",
+          "size": 2044,
+          "sha256": "6d6e07927938ebd5fda7dc3a644f24aa0697e7d804982804779de88b42a6c41e"
+        },
+        {
+          "path": "icons/server.png",
+          "size": 975,
+          "sha256": "370240c528d17d584b09bd798d988cd2494b6c32d12b501dc6c45b51a8db0c19"
+        },
+        {
+          "path": "icons/settings.png",
+          "size": 2817,
+          "sha256": "033a8ca4569eb30316b5adb96d64cc31f4520a696cc4b46d4a443c9bc36fda60"
+        },
+        {
+          "path": "icons/shield-alert.png",
+          "size": 1952,
+          "sha256": "7a3951d2104155036f008c0ceb53e4f761542599c11f37c59cd24b7c2c8aa70a"
+        },
+        {
+          "path": "icons/shield-check.png",
+          "size": 2092,
+          "sha256": "cb0e747a4ae3ed52be43f1b88a557cf40e30b5329391f5caf411d3b060920996"
+        },
+        {
+          "path": "icons/shield-off.png",
+          "size": 1769,
+          "sha256": "199522db418fbf39263a789d8f5732b6d508485fb08da0ec7156a96c9686f1d7"
+        },
+        {
+          "path": "icons/shield.png",
+          "size": 1695,
+          "sha256": "7f5101923a86c3b677702f162934679d9bdbcd6255170cd15ddb187b783f0a69"
+        },
+        {
+          "path": "icons/shopping-cart.png",
+          "size": 1914,
+          "sha256": "b7c5e936e89e8445b5539bf241312e2b27eaa610e9042ff52aafdb13e592516b"
+        },
+        {
+          "path": "icons/shuffle.png",
+          "size": 1978,
+          "sha256": "16656b9f77bf171177b8dd32b3740a627310651e69a1242fb76b078d562a395f"
+        },
+        {
+          "path": "icons/skull.png",
+          "size": 2221,
+          "sha256": "fafb6d7470f47fabf1da1af013988bb0bd0d39496db78aa9755a1bd4b81652e3"
+        },
+        {
+          "path": "icons/sliders-horizontal.png",
+          "size": 1469,
+          "sha256": "7263e197d4f245db6a848c41286e14665a28a26229c31b375234d7e4ac48316a"
+        },
+        {
+          "path": "icons/snowflake.png",
+          "size": 2444,
+          "sha256": "89acb02476ce44fc2938ccda8302ce8830daa36da34e3b91a2d6b58df3ca71ee"
+        },
+        {
+          "path": "icons/sparkles.png",
+          "size": 2731,
+          "sha256": "04f1c5ea9ca0289990c4ee18eac0917f7d57db6a9ad9f17c6431281d5f9c90e1"
+        },
+        {
+          "path": "icons/sprout.png",
+          "size": 1957,
+          "sha256": "189afbe1372a9d014c6386475fc72771fbe1e416710310b49ffe767c7d17b3bc"
+        },
+        {
+          "path": "icons/square.png",
+          "size": 851,
+          "sha256": "5274293688e0d371a45515079eaeb4b920b1a708c1ed28a4e53248b15014559c"
+        },
+        {
+          "path": "icons/star.png",
+          "size": 2134,
+          "sha256": "07a3d5173a46c5d59ce539e13f589866aebdda8e786db8a755911a7d3b9c9031"
+        },
+        {
+          "path": "icons/status_active.png",
+          "size": 3534,
+          "sha256": "2ecfd46a8c8fd13f83937662e4e0be675a96cccff84d7f70515f0ac0a2ffd382"
+        },
+        {
+          "path": "icons/status_failed.png",
+          "size": 3089,
+          "sha256": "4b227f0f63b9847c1a8c2a946f5d517b1e0ce7f5b594a83a9225676ba93b712c"
+        },
+        {
+          "path": "icons/status_idle.png",
+          "size": 2419,
+          "sha256": "b1ee3b90d8236909c284c93583955cf7eaa0449ce0bfb117c31123f280795da0"
+        },
+        {
+          "path": "icons/sun.png",
+          "size": 2146,
+          "sha256": "8f976cd71fbb6d213a19e78248de679e23168f588118953eca701f3dfe8ac7aa"
+        },
+        {
+          "path": "icons/sword.png",
+          "size": 1164,
+          "sha256": "6cc4f98ce5779b41a2d31448538604892a0e1f89a17ba2b43f94fbfb7c1125c0"
+        },
+        {
+          "path": "icons/swords.png",
+          "size": 1612,
+          "sha256": "1ade44838e58e8470534d91f6758cdc05adf2613a1a189e628b43cdf2d524dcb"
+        },
+        {
+          "path": "icons/target.png",
+          "size": 3130,
+          "sha256": "9021c66e818d4314ddf95c8cb06b95be3964a6480171bd2a4dbc36baba4f851a"
+        },
+        {
+          "path": "icons/tent.png",
+          "size": 1626,
+          "sha256": "72e9918f894a95eca4cd3bf597501fbc4a247e61aaabffbea2b4957c2c13b2d7"
+        },
+        {
+          "path": "icons/trash-2.png",
+          "size": 1504,
+          "sha256": "caa4d8baad89a8316f48ba77dae55876cfdb227c75a9fdc753b72d8e53363d72"
+        },
+        {
+          "path": "icons/trash.png",
+          "size": 1504,
+          "sha256": "caa4d8baad89a8316f48ba77dae55876cfdb227c75a9fdc753b72d8e53363d72"
+        },
+        {
+          "path": "icons/tree-pine.png",
+          "size": 1722,
+          "sha256": "eaf62132583a9b0fb43279215977bfe0302bc7d74bdad80a7b4c867071b23089"
+        },
+        {
+          "path": "icons/trees.png",
+          "size": 2111,
+          "sha256": "2588e2029afcdc43de3d641936a1987101bf52b68fb8934d5fbfe2b840f99007"
+        },
+        {
+          "path": "icons/triangle-alert.png",
+          "size": 1881,
+          "sha256": "495e332ea2ca2e051bdbbb2ff9c1abd8bf9cd3bdcb1bde4b47b64efb326ac520"
+        },
+        {
+          "path": "icons/trophy.png",
+          "size": 2119,
+          "sha256": "838bdc05b04af96e0605689fa704b96322e09aa89aab4e911f6b011bff30782f"
+        },
+        {
+          "path": "icons/type.png",
+          "size": 879,
+          "sha256": "76b99911f4f0eb43c65be55f65f447ae550c86503256d20ff0e6df18ade9953d"
+        },
+        {
+          "path": "icons/upload.png",
+          "size": 1171,
+          "sha256": "580200a985614311add2b4a10ccff81413defe0d88eecc616b7db02578a5316f"
+        },
+        {
+          "path": "icons/user-round.png",
+          "size": 1940,
+          "sha256": "0f8ea92efd560233a0fb1021e249dee1f9af8bc9d735665a47c99ece690c29d9"
+        },
+        {
+          "path": "icons/user.png",
+          "size": 1708,
+          "sha256": "2ce3c143029068b8d7d3df35fbba5031fa2fc69a2c820ad311ff0c96f7c74c6f"
+        },
+        {
+          "path": "icons/users.png",
+          "size": 2116,
+          "sha256": "83409ee66c9c4da9235e97821aef81210c8b11afd61c5902285ea13deb93e330"
+        },
+        {
+          "path": "icons/utensils.png",
+          "size": 1522,
+          "sha256": "73e7a5896e3cf6af92fac973258f4e5aa12e017a281b4381931e9ecaef420469"
+        },
+        {
+          "path": "icons/verified.png",
+          "size": 2713,
+          "sha256": "426ed33ed369a92cf3b745456815a0a10b8607704d1143a8e94568c138cd7cc4"
+        },
+        {
+          "path": "icons/volume-2.png",
+          "size": 1948,
+          "sha256": "4b662a796f70f0d9535aee394c00ad1bcd69be540b982fafa90c7c961060c54a"
+        },
+        {
+          "path": "icons/volume-x.png",
+          "size": 1703,
+          "sha256": "7e433485af28f0df43910cdef22270a39f6777ccb54b06e859867d0a3234835a"
+        },
+        {
+          "path": "icons/warehouse.png",
+          "size": 1646,
+          "sha256": "707407f204237a13d79e0d9f0f60e60ce336811f012f457ba7d8229542edf96e"
+        },
+        {
+          "path": "icons/waves.png",
+          "size": 2321,
+          "sha256": "b16f06d353e248681f32661dae8a0781946b59956d4185dab881b7d2091ee450"
+        },
+        {
+          "path": "icons/waypoints.png",
+          "size": 1889,
+          "sha256": "0f6519ccec2fe5b3f2a8478e0264fdc8fc11f9ff1be55208cb6062ffb37e63a7"
+        },
+        {
+          "path": "icons/wifi.png",
+          "size": 1902,
+          "sha256": "18961edc16a25df286deebf95bf7ac46b4ee1374f3ccb7cba9ef4abd8a45eeb3"
+        },
+        {
+          "path": "icons/wrench.png",
+          "size": 1882,
+          "sha256": "eb78949b6ec281258570eadd858cf2146924dc381001c3c9ad848e757220e96e"
+        },
+        {
+          "path": "icons/x-circle.png",
+          "size": 2460,
+          "sha256": "6c05cccf69485caf8884ccee39b9201cd07bbfda1cbd39c6d9b77aa414e07867"
+        },
+        {
+          "path": "icons/x.png",
+          "size": 842,
+          "sha256": "d483534b93d51e46bd6b51cfa7354a2070b5a69c31b4538bdd152465d216b5d8"
+        },
+        {
+          "path": "icons/zap.png",
+          "size": 1573,
+          "sha256": "68c71412952a78c07410f0792dff5d4ef200722c1e6c15d05d4c49ec1bac770f"
+        }
+      ],
+      "id": "icons"
+    },
+    {
+      "file": "ui/music-covers.bin",
+      "size": 1346567,
+      "sha256": "5d8deb758fbb9b81b2aec6988bf9b3ce95e989316b1e9b8f6cba0cc9324c1a94",
+      "files": [
+        {
+          "path": "music/covers/5cdd5f89.jpg",
+          "size": 19404,
+          "sha256": "e7c5c307cc6d6689b48ba681c4a0f801cf3200713fe4eb0496d054558418544a"
+        },
+        {
+          "path": "music/covers/13c1551e.jpg",
+          "size": 19651,
+          "sha256": "938dbb59bbb07f982a754f9051680082913ccdca7a7bd3214815bee09ecb608e"
+        },
+        {
+          "path": "music/covers/b5833503.jpg",
+          "size": 16124,
+          "sha256": "615251fc98503bf7c13f7e314e4c0a4e38f0f43ef463c7c31cb4ce71b4bbf4c0"
+        },
+        {
+          "path": "music/covers/3ebbe419.jpg",
+          "size": 15600,
+          "sha256": "c5d39da9fa022af925aca7f6693391e74b6892b74c92c0d21ce3e08e2af1ad89"
+        },
+        {
+          "path": "music/covers/e0cab335.jpg",
+          "size": 27700,
+          "sha256": "37f464d4c8862d8a5963a5b61d252a06a2cee5e331991538bb662358fe4bbd37"
+        },
+        {
+          "path": "music/covers/94c86eb9.jpg",
+          "size": 27700,
+          "sha256": "37f464d4c8862d8a5963a5b61d252a06a2cee5e331991538bb662358fe4bbd37"
+        },
+        {
+          "path": "music/covers/4fd89470.jpg",
+          "size": 16429,
+          "sha256": "70982e93040fb32da663a93edff284cd10bfd7539c7e0f70501577f5d054fab0"
+        },
+        {
+          "path": "music/covers/88e4ae41.jpg",
+          "size": 13235,
+          "sha256": "bcb913601063f89909260ea07b4f181be5f821eab2f80b8a7757b82398ebb0f9"
+        },
+        {
+          "path": "music/covers/ae520ec9.jpg",
+          "size": 23968,
+          "sha256": "927f12d9249ea0d76802021e911ae9bff490b6ef949ab9a9606c775999021e13"
+        },
+        {
+          "path": "music/covers/5ce528fa.jpg",
+          "size": 20528,
+          "sha256": "91f3ec2293e283e884ac271528283f128fa7b0c8de51640861a99c55249ee3bc"
+        },
+        {
+          "path": "music/covers/33f8e1fd.jpg",
+          "size": 20528,
+          "sha256": "91f3ec2293e283e884ac271528283f128fa7b0c8de51640861a99c55249ee3bc"
+        },
+        {
+          "path": "music/covers/f9ee9a2f.jpg",
+          "size": 26009,
+          "sha256": "de6657e8131d52e0c8c67b181d461d78089b6a8edff63763b00f1bc9ef32c75f"
+        },
+        {
+          "path": "music/covers/f4784afd.jpg",
+          "size": 17869,
+          "sha256": "0584bdf44d686629e26c1e739d835dfd95c2a4030ccd72f3d32f10234c71fb8c"
+        },
+        {
+          "path": "music/covers/b4355ae1.jpg",
+          "size": 26175,
+          "sha256": "3bd7afcd3fdbf68d66ddd44043104e2d252bcb35c36bf7e77b81c4ab9f7c8483"
+        },
+        {
+          "path": "music/covers/942deedb.jpg",
+          "size": 24149,
+          "sha256": "f45f4672b13cc13366cdddf1e374540482626b06515fc319aeb1821f81200a39"
+        },
+        {
+          "path": "music/covers/7593a1ce.jpg",
+          "size": 12276,
+          "sha256": "5579ac0089373a4dd93137cece9bf928195b5280cf3c2aa5027d18162d89b764"
+        },
+        {
+          "path": "music/covers/c11cd4ac.jpg",
+          "size": 1175,
+          "sha256": "6a72657fd121066f4bd67e288e381ec26ebf61537ae85fc5eb9db8548d411abb"
+        },
+        {
+          "path": "music/covers/66e166c8.jpg",
+          "size": 23371,
+          "sha256": "0384f27d00fbc884a92bcf1b94826990eeda74556011d1635be5ef429f6885d6"
+        },
+        {
+          "path": "music/covers/551e9e05.jpg",
+          "size": 25691,
+          "sha256": "b3e1f123c90056ba2eea2208d488783181db9b2c0417d5177af09257c469349f"
+        },
+        {
+          "path": "music/covers/53f7cec8.jpg",
+          "size": 16665,
+          "sha256": "73d3929b45e0cda824c675e52d85f1dcbf898de6890fae31b3f686d54710ceb5"
+        },
+        {
+          "path": "music/covers/aec17cba.jpg",
+          "size": 18051,
+          "sha256": "b0486d5de3749d2b213d9d8f2c0b129b4c971d032556166a4152c80acfb8d303"
+        },
+        {
+          "path": "music/covers/ae919775.jpg",
+          "size": 11479,
+          "sha256": "520322d0363520d0533717385737261e2117c698cdcbdd6b7be5b551d7331efe"
+        },
+        {
+          "path": "music/covers/9124c3c3.jpg",
+          "size": 41042,
+          "sha256": "b112d24f60053eff5b805ad57492cf0821849c72a477b8be97d3d81727aebf9f"
+        },
+        {
+          "path": "music/covers/bc0de0d2.jpg",
+          "size": 24949,
+          "sha256": "210ccc9581fcd82ffe3e7b116197e62b9c7a1629656a1f8ea5447fa6280210f1"
+        },
+        {
+          "path": "music/covers/64161a6b.jpg",
+          "size": 14636,
+          "sha256": "5de6c9f1b298d2447b93aceecba80d4c0754acad4e46f4d66255dfb58a1420b4"
+        },
+        {
+          "path": "music/covers/4ae22a77.jpg",
+          "size": 23330,
+          "sha256": "855c5e73a977da33acf717fa44a6e7522974af0aec2ce3901b3f7ba372eebcef"
+        },
+        {
+          "path": "music/covers/208d47fd.jpg",
+          "size": 18619,
+          "sha256": "1c61092950357853dc5ee99ab8b82463dd71fd0eac2df911d2465e20ca5b179d"
+        },
+        {
+          "path": "music/covers/d045c426.jpg",
+          "size": 23462,
+          "sha256": "5f48e592342c869292d095d8e4aa676b89835faea7a32ddc638816428e97949e"
+        },
+        {
+          "path": "music/covers/4356c86b.jpg",
+          "size": 13510,
+          "sha256": "a9c5a24a69454e969f756a2a52b2e54d1152af62101a86d5d45376a297c10c73"
+        },
+        {
+          "path": "music/covers/e8f8ad37.jpg",
+          "size": 21127,
+          "sha256": "918040a26af3f418212206255add70d9579016aca87166b246f2470e539a8ace"
+        },
+        {
+          "path": "music/covers/f9bfd37f.jpg",
+          "size": 32576,
+          "sha256": "92cd18c86d1a4bf027251102118e320649a6dfc38dbf161c6aa8389a5466be5b"
+        },
+        {
+          "path": "music/covers/b2b27493.jpg",
+          "size": 15570,
+          "sha256": "ccc377e290b87edaf3050370f8f9d6bd5f0ca74bef2c4409a6698a617e1d6a7a"
+        },
+        {
+          "path": "music/covers/cc7cad19.jpg",
+          "size": 14302,
+          "sha256": "6fe94a901679ffd7f8c78a41d366dd105a61120ae3752025c93ffecc5a0ac7bb"
+        },
+        {
+          "path": "music/covers/b27186a7.jpg",
+          "size": 23728,
+          "sha256": "8c2b0de531d3ef9b297561c2c5abb819c1e38f50ccd0d0b9d1c8fe162d328127"
+        },
+        {
+          "path": "music/covers/80f094dd.jpg",
+          "size": 12452,
+          "sha256": "96a3df97a31360705bcbd2c8010bffb69fbb141131a7e4be0d0f84f69677b3b3"
+        },
+        {
+          "path": "music/covers/d1795b90.jpg",
+          "size": 21176,
+          "sha256": "7e4ef6b8562c3f0591c4d4e489185771740000196ccc5d0b738f1a5dcddf83be"
+        },
+        {
+          "path": "music/covers/33a77d08.jpg",
+          "size": 20792,
+          "sha256": "5f8c3ddc35f27a577d51c6885833943fed998758503a7d5fd35989cf1b0994cf"
+        },
+        {
+          "path": "music/covers/dd275a4f.jpg",
+          "size": 27408,
+          "sha256": "0a4f47972cb5b1b2453c1f9af0ae97b994e1028ceccc7956905d590569065814"
+        },
+        {
+          "path": "music/covers/f5522377.jpg",
+          "size": 17080,
+          "sha256": "b4fcd7e6436eb100f37ae94138eb8e70d2d2308c80ebb8aa56129898e0dee22b"
+        },
+        {
+          "path": "music/covers/faf12aaf.jpg",
+          "size": 23454,
+          "sha256": "7dfcf6037bbfdbb7164c178155dbbe25c3fae6ed2a61ac80c2a26075d53e11ca"
+        },
+        {
+          "path": "music/covers/91fe8a0e.jpg",
+          "size": 25862,
+          "sha256": "1e992d99691019e4ffa0c414f4db02b06c24bf0661a39ab96b0c071dbf58843e"
+        },
+        {
+          "path": "music/covers/4611ac88.jpg",
+          "size": 18424,
+          "sha256": "507e2b42bde3ef9b972ac47fbf7656d0d831d8ccec612b2e4ea0b29cac24beee"
+        },
+        {
+          "path": "music/covers/e0f50088.jpg",
+          "size": 19869,
+          "sha256": "e3e5875717130e4112ad98146bc125a36ccd57f07104d4ac5b532dffec5a6525"
+        },
+        {
+          "path": "music/covers/b24b7c7f.jpg",
+          "size": 12651,
+          "sha256": "df5921fb8b4dadcc9415a8bc4586ba9ad2e6e2522c454eaa5510a623d3218410"
+        },
+        {
+          "path": "music/covers/14599ee9.jpg",
+          "size": 27853,
+          "sha256": "a6848180821756fe5c189b4b9243191c3602b6217e95c25b1cb0e31577877e9c"
+        },
+        {
+          "path": "music/covers/128327e0.jpg",
+          "size": 15570,
+          "sha256": "ccc377e290b87edaf3050370f8f9d6bd5f0ca74bef2c4409a6698a617e1d6a7a"
+        },
+        {
+          "path": "music/covers/abe036c7.jpg",
+          "size": 29451,
+          "sha256": "e0520699d77e0d07fb24082bd4e989928e84b0a040d57288215caeac9b55a865"
+        },
+        {
+          "path": "music/covers/679aa086.jpg",
+          "size": 26847,
+          "sha256": "86013295673ccc8f6cba9bdcbb26a5bc41ec5c1a627643c9d06ac676023a5773"
+        },
+        {
+          "path": "music/covers/c84100ba.jpg",
+          "size": 18915,
+          "sha256": "a8dd6705978c42df1528be73fa9560385c2fb209238b6a61ec8ce0219e1f25d4"
+        },
+        {
+          "path": "music/covers/cac54f6c.jpg",
+          "size": 20111,
+          "sha256": "3d1ab0cfda292d3ecdbaee03ca7af9c9150ecac1760cc4ff98d2adbb28086ad4"
+        },
+        {
+          "path": "music/covers/2d953a12.jpg",
+          "size": 17403,
+          "sha256": "51f2549de1cc096219e67305b585ccd4ea9b1000c25230d79eea4d6e6a218a84"
+        },
+        {
+          "path": "music/covers/67c8343d.jpg",
+          "size": 26334,
+          "sha256": "7b24d6e116af15cb3f94b256ba3247434da482d2ea7c5264200eea7753988b07"
+        },
+        {
+          "path": "music/covers/5284cdae.jpg",
+          "size": 24615,
+          "sha256": "3aeb516cb5ad1e6745132437b9c72615dec884fbc1f8c1ee1903105dd38b2a9b"
+        },
+        {
+          "path": "music/covers/afe1f233.jpg",
+          "size": 22515,
+          "sha256": "dc431b9bcebf9bd266219d0f288a8b9ebebf6840b9450c2d11aa121b38d68e9c"
+        },
+        {
+          "path": "music/covers/0d715564.jpg",
+          "size": 16390,
+          "sha256": "ffaf4b5b0f5aebd427fe17e8bad06833662d25e20ec554ea557bc3eb21fddd59"
+        },
+        {
+          "path": "music/covers/92fcd0e6.jpg",
+          "size": 20475,
+          "sha256": "31c9a40e621accba91e8784a1e45469b880e8189046891c48274717354731ba8"
+        },
+        {
+          "path": "music/covers/0a21efa4.jpg",
+          "size": 10186,
+          "sha256": "d732c5aada65312ac77cb80e3c0701e3e0a71a4c200d526e92c2cb72d696e27e"
+        },
+        {
+          "path": "music/covers/ce1cc09f.jpg",
+          "size": 25701,
+          "sha256": "de6f1517a02b05f83c721f2a4a49ecbbc07289abb6001d4f0d856ba0d83a7730"
+        },
+        {
+          "path": "music/covers/92bd5ffb.jpg",
+          "size": 22975,
+          "sha256": "5cbc60fe50b519f16a64621ffe22f72f23ecb8ed6ea072aa3e99f4ad873b896c"
+        },
+        {
+          "path": "music/covers/d022f107.jpg",
+          "size": 23936,
+          "sha256": "aa264c04f874657c6f012f7c4c53dc644f64ce0548bd9ec6dc56f271aa0dcbde"
+        },
+        {
+          "path": "music/covers/194e0b3b.jpg",
+          "size": 20628,
+          "sha256": "5816ca248ab2b07d3ef9446fe0aca58593916eb0d5ec533eed92179f3ca98daf"
+        },
+        {
+          "path": "music/covers/976f18c4.jpg",
+          "size": 13838,
+          "sha256": "0ad4016b5f0a81c1aa96ca34bd5ab90ad4b458a776843b470d58e62847b9a9f5"
+        },
+        {
+          "path": "music/covers/b9ded6b6.jpg",
+          "size": 18691,
+          "sha256": "23b5e64f0aa11184099b598702b67832ec904a51958992ad4c338d14a85367cc"
+        },
+        {
+          "path": "music/covers/adb231c4.jpg",
+          "size": 20851,
+          "sha256": "3f064fc8233201fdec0ca7f0c7dc414191c744134bd7ab69e652edadb5dd89fa"
+        },
+        {
+          "path": "music/covers/df3e0d75.jpg",
+          "size": 18024,
+          "sha256": "0041fc76a110daeed314d66f8164effb33609b49d36c610c07fcf1be661fd629"
+        },
+        {
+          "path": "music/covers/aa0a5176.jpg",
+          "size": 15462,
+          "sha256": "be73b72c32573379ad414c219da8513a441cd23f2535892e81d6e3f260934101"
+        }
+      ],
+      "id": "covers"
+    },
+    {
+      "file": "ui/items-99-nights.bin",
+      "size": 1580591,
+      "sha256": "68da4b9a3a692357575ae92beeba099f8cc4c9c52359dbef778916ee8e223548",
+      "files": [
+        {
+          "path": "items/99nights/alien.png",
+          "size": 29424,
+          "sha256": "04a15224002d94fc36dc95f8e48d0b704fac8863f7225bc887bf3be5408a7138"
+        },
+        {
+          "path": "items/99nights/alien_armor.png",
+          "size": 10158,
+          "sha256": "0afc8c8f53a266c2a4e346ee518ab86cced8052cd9da22ec0fcff929996f43b0"
+        },
+        {
+          "path": "items/99nights/alpha_wolf_corpse.png",
+          "size": 13607,
+          "sha256": "8c206e0d02d7dfa9e63c91891970cd35b8b4034870abe3cee5ab3615bc282e38"
+        },
+        {
+          "path": "items/99nights/alpha_wolf_pelt.png",
+          "size": 10703,
+          "sha256": "c046fc4a3c6ac285065dcda9fe618447dbace96a4383c63a9f6aeaa1753d2a19"
+        },
+        {
+          "path": "items/99nights/ammo_crate.png",
+          "size": 25103,
+          "sha256": "ccb6773fee611a3f81c755bc82f35022ef916362d13ab029fe2ec187b84376f8"
+        },
+        {
+          "path": "items/99nights/anvil_back.png",
+          "size": 8156,
+          "sha256": "ccb493012945f170e81a4266c7eca9d5e047f056f40cbef5e0e1dde54b939dee"
+        },
+        {
+          "path": "items/99nights/anvil_base.png",
+          "size": 9564,
+          "sha256": "a630c548669697204791b9ac44f2a357ed966745d4718ef6922e93c697b9729b"
+        },
+        {
+          "path": "items/99nights/anvil_front.png",
+          "size": 9433,
+          "sha256": "587564c40b2e580c4a223e917ee26b011d5c70f1dacb18becb6302de05b163e2"
+        },
+        {
+          "path": "items/99nights/apple.png",
+          "size": 6491,
+          "sha256": "cc58bc3b8c397580af0cfeb769635b7036f2026db69e725c39d5701cefbf069d"
+        },
+        {
+          "path": "items/99nights/arctic_fox_pelt.png",
+          "size": 29928,
+          "sha256": "6fced32ee5d405e33cbb5f91bc8cbf6e962ac1a8157e8599250b9cce112d3875"
+        },
+        {
+          "path": "items/99nights/bandage.png",
+          "size": 8805,
+          "sha256": "416f58037c3d47e05789becdbeffbfdaf9e9cf0933e91309e863b324221f23ae"
+        },
+        {
+          "path": "items/99nights/bear_corpse.png",
+          "size": 11407,
+          "sha256": "e9fb48123fdf2a1e58e97e164b3c864b10161e43d117fb48816eaf520ee54e86"
+        },
+        {
+          "path": "items/99nights/bear_pelt.png",
+          "size": 9320,
+          "sha256": "76a9001ec4152ec218a7cef2f4385ca925028c3412924d6e954ce50241c8d65b"
+        },
+        {
+          "path": "items/99nights/berry.png",
+          "size": 17565,
+          "sha256": "80cbe525ff6e9303782a6af3dce0e1895884ed5b176309fee3e0bccf32af1da0"
+        },
+        {
+          "path": "items/99nights/biofuel.png",
+          "size": 18155,
+          "sha256": "476527e589342cdcaf286b0c00076ab2d754b434235c05fcb83dd32c1840b035"
+        },
+        {
+          "path": "items/99nights/blowpipe.png",
+          "size": 29675,
+          "sha256": "5aad4d21b1da2fb12947af4ee1126f6b3a8f0d9ec014eb5ebcae695f9fb0b389"
+        },
+        {
+          "path": "items/99nights/bolt.png",
+          "size": 4932,
+          "sha256": "11fa4ac47ee2dbdbaa62d2d49fc1e43faa1e30f03a3871a1499eeef8343bf874"
+        },
+        {
+          "path": "items/99nights/broken_fan.png",
+          "size": 10085,
+          "sha256": "3000cd9dbbef09bfeb18dbf5ef520c5f6a76b4ce258ecf2cdfdfef760ccd7926"
+        },
+        {
+          "path": "items/99nights/broken_microwave.png",
+          "size": 19894,
+          "sha256": "568bd15ea8db2f8770204461ca8aee1d7dc89f7c66f9d639bed59e652450d5a8"
+        },
+        {
+          "path": "items/99nights/bunny_foot.png",
+          "size": 3597,
+          "sha256": "d4eb0da1e7383fafca62e294bec2f16cacbf5f8b18d215c6cca05c22dbf332d0"
+        },
+        {
+          "path": "items/99nights/cake.png",
+          "size": 16420,
+          "sha256": "72a2e8c5d408bb6e3439efe099550783aff58fda709f6538ae4b9b689150f7b0"
+        },
+        {
+          "path": "items/99nights/carrot.png",
+          "size": 6035,
+          "sha256": "d07d20dc518c2bcacccb3831144c5f8b3487d6c319ca1e41825b451d67a02067"
+        },
+        {
+          "path": "items/99nights/chainsaw.png",
+          "size": 7488,
+          "sha256": "125d7f1696608c0344c993fb44ccfa0b4fb62a128b1c824e86645ec94e683322"
+        },
+        {
+          "path": "items/99nights/chair.png",
+          "size": 13472,
+          "sha256": "5ff5fa2dbba6cae0e8962fdfb4c58cb1e337e4fe5313962b172c3bae44414e76"
+        },
+        {
+          "path": "items/99nights/chili.png",
+          "size": 8021,
+          "sha256": "3af4242953b7e9a8dd8e6406f67027ef143ba7b9d88984d1cabeba8fd40abb75"
+        },
+        {
+          "path": "items/99nights/coal.png",
+          "size": 18885,
+          "sha256": "cf9c82b028c75464b30985f440ae3aff6861edc9d6b9ef07bad4f2b15211fd3b"
+        },
+        {
+          "path": "items/99nights/cooked_morsel.png",
+          "size": 3885,
+          "sha256": "1e5935bc1eb0de00e1fe3e656624c49f25e1ef82db3c5ee17df552ffec66dd8d"
+        },
+        {
+          "path": "items/99nights/cooked_ribs.png",
+          "size": 7964,
+          "sha256": "64cdb5f39a9264ad4b579750854e13e9c8dfac90ea241f08cae86990d2572c33"
+        },
+        {
+          "path": "items/99nights/cooked_steak.png",
+          "size": 5681,
+          "sha256": "03ab117622cad96df5fbe8986eae73816eed95bc939b44d684e690171fb008b1"
+        },
+        {
+          "path": "items/99nights/corn.png",
+          "size": 14684,
+          "sha256": "be4d7a6bf244c3422aca2570aaad47613a3d7d8cf0ea5f807abef55e35597eec"
+        },
+        {
+          "path": "items/99nights/crossbow.png",
+          "size": 11828,
+          "sha256": "e4787ec14d9cc9aafa84c6caf2486ff3f155b1f3d33033e60193bba47bc52e02"
+        },
+        {
+          "path": "items/99nights/crossbow_cultist.png",
+          "size": 14821,
+          "sha256": "277e84acc9ae598a4c4797df16f3e1646e1919beed44d427b9e9dadb4a96ce27"
+        },
+        {
+          "path": "items/99nights/cultist.png",
+          "size": 11455,
+          "sha256": "a7256a5c864cd823752d83eb443a73461ad0fb1cbb71a0ececd3074ccf366e11"
+        },
+        {
+          "path": "items/99nights/cultist_gem.png",
+          "size": 6887,
+          "sha256": "addff09ca3050846a2c3ac75dd2b9426ad13ac8cc233516af3c77d7f89fabd48"
+        },
+        {
+          "path": "items/99nights/cultist_king_antler.png",
+          "size": 11976,
+          "sha256": "11171547db97665b1bb506ba55f7c4285267fead3b35c34224eb4e604f313bdb"
+        },
+        {
+          "path": "items/99nights/defense_blueprint.png",
+          "size": 15705,
+          "sha256": "911b8f60aa23dc3c1868bba9808d65f445104e2ccfca6293d71aabc96461743e"
+        },
+        {
+          "path": "items/99nights/diamond.png",
+          "size": 1107,
+          "sha256": "e18ea8f1c391fae047a8697a141b5d7a57cd5a2208c5d7d312e4a58d792bf8e2"
+        },
+        {
+          "path": "items/99nights/flame_thrower.png",
+          "size": 4539,
+          "sha256": "23a7287e9d74133b68bd8eb5ecbe01d8fbc2449ab58c5365e7223a7d5efc09d4"
+        },
+        {
+          "path": "items/99nights/forest_gem.png",
+          "size": 6887,
+          "sha256": "addff09ca3050846a2c3ac75dd2b9426ad13ac8cc233516af3c77d7f89fabd48"
+        },
+        {
+          "path": "items/99nights/fuel_canister.png",
+          "size": 14594,
+          "sha256": "3327838625bd2ba8287eda9269ac0bd54278a1240421c531e3de674a77dbd4b4"
+        },
+        {
+          "path": "items/99nights/giant_sack.png",
+          "size": 24665,
+          "sha256": "e6de63c717032171f59358b40ba1e9a9d89881a5f105da75fdecac49822a3764"
+        },
+        {
+          "path": "items/99nights/gold_shard.png",
+          "size": 7513,
+          "sha256": "d1b325f2c0aa1c0b788bc4fef7fb11752ceebab8e64db6de874b30dde89d82f0"
+        },
+        {
+          "path": "items/99nights/good_axe.png",
+          "size": 7551,
+          "sha256": "189a1bafcc703995c9b460bb87ab34310eef64edcfea1b661ce5137df8307249"
+        },
+        {
+          "path": "items/99nights/good_sack.png",
+          "size": 18891,
+          "sha256": "432ac275632441cf1bc710e527ac030a60f6419afb3ef2771751f912f0d8ee68"
+        },
+        {
+          "path": "items/99nights/hearty_stew.png",
+          "size": 13808,
+          "sha256": "fd900895853514b301b7907cd119610f2bc64825166022b04f886947641153f4"
+        },
+        {
+          "path": "items/99nights/hologram_emitter.png",
+          "size": 24616,
+          "sha256": "112763439ed89a8f83a6379d3056a8b0fb861dd668324937e3338c82efd65baa"
+        },
+        {
+          "path": "items/99nights/ice_axe.png",
+          "size": 7058,
+          "sha256": "275b23c80fea0ca3bf48525fefe3db53861adf12e8d22b73d74c71e52f805e80"
+        },
+        {
+          "path": "items/99nights/ice_sword.png",
+          "size": 7944,
+          "sha256": "4a788a6b0e1a2a726b876b68a86366f3390b8d3b8e2f0d11fb5d8803cad16dac"
+        },
+        {
+          "path": "items/99nights/infernal_crossbow.png",
+          "size": 22213,
+          "sha256": "bd3481ff2620f6f59d2a85b0339d0aeaa33849bea0bf6aa1510e5cb4732ff517"
+        },
+        {
+          "path": "items/99nights/infernal_sack.png",
+          "size": 22197,
+          "sha256": "727812f536d91ad22282454fdbe4f96ee6b75c91714a4cb329d061d93a0dc079"
+        },
+        {
+          "path": "items/99nights/infernal_sword.png",
+          "size": 1304,
+          "sha256": "dec2e2fed1978dcbfffa8b6490a618702178203fa2b75947fd05f6d5ba2173ed"
+        },
+        {
+          "path": "items/99nights/iron_armor.png",
+          "size": 8790,
+          "sha256": "816585531d0af1fe88e5fad5d14e64fef80ff2cbdadb4c5965bb1d0e6e28ba1f"
+        },
+        {
+          "path": "items/99nights/item_chest.png",
+          "size": 13531,
+          "sha256": "94f29882fb3b2d65988a5813af0db8c543b6e2685b8c62cacddbc753d135f2a4"
+        },
+        {
+          "path": "items/99nights/item_chest2.png",
+          "size": 14314,
+          "sha256": "d5a8ad218202580dcfd1cd0c13f32fc29187e23566294dedfac618d6baecc204"
+        },
+        {
+          "path": "items/99nights/item_chest3.png",
+          "size": 15925,
+          "sha256": "1888523bfd9472c9ccae90905ac2024b803fe68adc9d7c1121e990390e83c388"
+        },
+        {
+          "path": "items/99nights/item_chest4.png",
+          "size": 20365,
+          "sha256": "5800a6b6601d36ae023f064b99ba7fc19c5e5ac57b9403f535a98fff6a29e34b"
+        },
+        {
+          "path": "items/99nights/item_chest6.png",
+          "size": 19063,
+          "sha256": "6cca883046b805b0d72a490ad54649497325d771a3b082e3a245e7e3c7aa4b80"
+        },
+        {
+          "path": "items/99nights/katana.png",
+          "size": 4913,
+          "sha256": "f26c3e9086c734a5dd582b50920aa480c2c05b2953a10ab92287cc1dc822f1c9"
+        },
+        {
+          "path": "items/99nights/kunai.png",
+          "size": 13814,
+          "sha256": "f46b23afc1cf7b9e4796c8a57f1a3affccda7cf43463938a40e64780f4a76679"
+        },
+        {
+          "path": "items/99nights/laser_cannon.png",
+          "size": 4096,
+          "sha256": "389d641514b0cb30bb2c92576cb3ade16aeaa5fb4a10eb54e74002ade41003e8"
+        },
+        {
+          "path": "items/99nights/laser_sword.png",
+          "size": 3099,
+          "sha256": "c034dd7083ec45ac741dbfa34a80b6c8f3061d00c66239f4e14f2a7b1d28b9af"
+        },
+        {
+          "path": "items/99nights/leather_armor.png",
+          "size": 6832,
+          "sha256": "674390aa45471f186146142d6b007f7909a9927b3ba6f33eda4769a934a3bf78"
+        },
+        {
+          "path": "items/99nights/log.png",
+          "size": 13505,
+          "sha256": "5864d67217626ba0c503d0cd4e665e575171cfc820841c0476a390e957a6e534"
+        },
+        {
+          "path": "items/99nights/mammoth_tusk.png",
+          "size": 6646,
+          "sha256": "1f49a5217c923bfd8288a0e9ce2cab8a40d166a0f2a74f1c5e88a01012fb41e5"
+        },
+        {
+          "path": "items/99nights/meat__sandwich.png",
+          "size": 14544,
+          "sha256": "74e97d306b5dd23409ce59835780236b80e22f38e0be492e1a8cab5a066bc7e3"
+        },
+        {
+          "path": "items/99nights/medkit.png",
+          "size": 11781,
+          "sha256": "fc2bbcd40e8df6fff95097f528b61f024ec8131ac945b30727a6c5e657bc2040"
+        },
+        {
+          "path": "items/99nights/metal_chair.png",
+          "size": 6436,
+          "sha256": "b76a473ae15d999cfe1eef24b6766bc1c7948ebcd4e043246c24d08c4542f7f4"
+        },
+        {
+          "path": "items/99nights/meteor_shard.png",
+          "size": 7536,
+          "sha256": "902113bb56244acf569b9d5a8c29780817f05de9ce0f230acd8e11787360db70"
+        },
+        {
+          "path": "items/99nights/morningstar.png",
+          "size": 24393,
+          "sha256": "64e3607bc82c06acd75810ef10cd48324bd6a368c9e7b4abd809a4dd3480aa5f"
+        },
+        {
+          "path": "items/99nights/morsel.png",
+          "size": 7881,
+          "sha256": "5a8065bb3ef317a5f63b29136cbf51f4cfa3c86367e50d34bc37761d103fb345"
+        },
+        {
+          "path": "items/99nights/obsidiron_body.png",
+          "size": 11129,
+          "sha256": "61021301043d80d62ad332c71396b4607535c20fed831740fda8a98eedd9b6ef"
+        },
+        {
+          "path": "items/99nights/obsidiron_hammer.png",
+          "size": 6371,
+          "sha256": "797b1fa317528d25c8d260a2b7909037e999b69474f6ff374cbe3deae592f971"
+        },
+        {
+          "path": "items/99nights/obsidiron_ingot.png",
+          "size": 7795,
+          "sha256": "30c25bc1cd7e4bc17a9fe89feaf01d10f8eca28386e9574f816760a7724a87a1"
+        },
+        {
+          "path": "items/99nights/oil_barrel.png",
+          "size": 13178,
+          "sha256": "8e451a1ca7484c5673be5268d6deee29ef5af679ce7609b28f56fbffe1a782a6"
+        },
+        {
+          "path": "items/99nights/old_axe.png",
+          "size": 5943,
+          "sha256": "8547143a0dc2be2b8a0b7cc86435c78395386c8978f569f66fcaa9050e6f7f36"
+        },
+        {
+          "path": "items/99nights/old_car_engine.png",
+          "size": 23657,
+          "sha256": "347729a0502b42f0141f36db925d5fd80284c65793b4a2cbc3c20235c37c4245"
+        },
+        {
+          "path": "items/99nights/old_flashlight.png",
+          "size": 9255,
+          "sha256": "7248b3184b46e276127cfae2361a1c1707ac7df59c8a8244d8e759e1003b4607"
+        },
+        {
+          "path": "items/99nights/old_radio.png",
+          "size": 19852,
+          "sha256": "bcd1642d7f203e0f113317e70863733ccec7135c06dbcb549f4e78239d3c142b"
+        },
+        {
+          "path": "items/99nights/old_sack.png",
+          "size": 24376,
+          "sha256": "c248e73d77a83f357c22e226f33209cf0e438d606431840a7bc31bb9353a0de6"
+        },
+        {
+          "path": "items/99nights/poison_spear.png",
+          "size": 4458,
+          "sha256": "da68975d3ab316bf10782af40fea68165c835ba725a4c8d3fddff716abb28f2b"
+        },
+        {
+          "path": "items/99nights/polar_bear_pelt.png",
+          "size": 20898,
+          "sha256": "3705aa36cead5af303cc98b98c0802685900836f49b7484cdcc80d7fbf368fde"
+        },
+        {
+          "path": "items/99nights/pumpkin.png",
+          "size": 19868,
+          "sha256": "e374b359dadc07bfdfc5ddd30b60b9cf2fd6bff71164803276effd3b89a7179e"
+        },
+        {
+          "path": "items/99nights/rabbit_foot.png",
+          "size": 3597,
+          "sha256": "d4eb0da1e7383fafca62e294bec2f16cacbf5f8b18d215c6cca05c22dbf332d0"
+        },
+        {
+          "path": "items/99nights/raw_morsel.png",
+          "size": 7881,
+          "sha256": "5a8065bb3ef317a5f63b29136cbf51f4cfa3c86367e50d34bc37761d103fb345"
+        },
+        {
+          "path": "items/99nights/raw_obsidiron_ore.png",
+          "size": 10166,
+          "sha256": "3b8b64a324ae23fa31cdc3e995771ad9addb2e6cec167b4020c5fa6a6a6e509d"
+        },
+        {
+          "path": "items/99nights/ray_gun.png",
+          "size": 12320,
+          "sha256": "8bbb91f64c2218b367662a9870867eac1e75d12d0174b20418d7401b5c016455"
+        },
+        {
+          "path": "items/99nights/raygun.png",
+          "size": 12320,
+          "sha256": "8bbb91f64c2218b367662a9870867eac1e75d12d0174b20418d7401b5c016455"
+        },
+        {
+          "path": "items/99nights/revolver.png",
+          "size": 12306,
+          "sha256": "68d50a04c3e54eefbde61d1bfeba2af2bf8ae259a4a818d868523154d8f02b67"
+        },
+        {
+          "path": "items/99nights/revolver_ammo.png",
+          "size": 14035,
+          "sha256": "7136071261df460a56c83662c4f956d901a1f991a3b79ff6b0f85b3a4f4fdb9d"
+        },
+        {
+          "path": "items/99nights/ribs.png",
+          "size": 10542,
+          "sha256": "26c054dbe2f111353bd3b0e5d78c0eeaa9e950b316f1b9fa2efa3a2db7d92d9a"
+        },
+        {
+          "path": "items/99nights/rifle.png",
+          "size": 3510,
+          "sha256": "4ffcf889ff285b08e771fbb932d9b1eeb81d37a9459e74c1a5f05a1f1e600b96"
+        },
+        {
+          "path": "items/99nights/rifle_ammo.png",
+          "size": 13064,
+          "sha256": "e21c0361323af2112a02e444a75a561a926f84a3cc3822f21b568d3959b34379"
+        },
+        {
+          "path": "items/99nights/riot_shield.png",
+          "size": 20100,
+          "sha256": "8a24ce2599bc328061feef00f20700b4694f26aac59204ff2029ddaeb62e1cac"
+        },
+        {
+          "path": "items/99nights/sacrifice_totem.png",
+          "size": 15805,
+          "sha256": "a300c6291c0f1446ce45a36b8c0b912b6d832fdc4a98b805244ee3a1696aec50"
+        },
+        {
+          "path": "items/99nights/sapling.png",
+          "size": 4433,
+          "sha256": "e5bde0618645e87834fb19164b46149842a1a95ae7982ef44131f1fa3d247b80"
+        },
+        {
+          "path": "items/99nights/scalding_obsidiron_ingot.png",
+          "size": 3157,
+          "sha256": "9d12b8d7f296e3c1dec122d8438cb46727387b158a3bf8a6aaa938d8935c732d"
+        },
+        {
+          "path": "items/99nights/scorpion_shell.png",
+          "size": 12959,
+          "sha256": "c83b813e0648e6e9202081bc7685cad6eb0e91571a68881de690d2c4e96237ed"
+        },
+        {
+          "path": "items/99nights/scythe.png",
+          "size": 1913,
+          "sha256": "479edd0c5afc9dd61d4e6efef741aaaffd3f4e864b9beab35d757c7df76df0e9"
+        },
+        {
+          "path": "items/99nights/seed_box.png",
+          "size": 17708,
+          "sha256": "d02ee884dbd4bef0e1f88cfb50532eb6faaa38df4e521e5d9a3bc99dcaea5101"
+        },
+        {
+          "path": "items/99nights/sheet_metal.png",
+          "size": 22694,
+          "sha256": "75384c45b14d78f8aea2b34186666f02fbea38d8d3602d0f51d4916b84903e0a"
+        },
+        {
+          "path": "items/99nights/shotgun.png",
+          "size": 27661,
+          "sha256": "95f02e447005b985dc0acb253d8412d5c98dad0cef941972e47b4eec24f07f5b"
+        },
+        {
+          "path": "items/99nights/shotgun_ammo.png",
+          "size": 15656,
+          "sha256": "43664c59a7beac8e8ba1c2ce4deecb2cd72243099c033106ee678ea4ec91a413"
+        },
+        {
+          "path": "items/99nights/spear.png",
+          "size": 4458,
+          "sha256": "da68975d3ab316bf10782af40fea68165c835ba725a4c8d3fddff716abb28f2b"
+        },
+        {
+          "path": "items/99nights/steak.png",
+          "size": 17693,
+          "sha256": "10f502b9f28d353fa549998f72e6b191b0bc2f48c71ecb57b6d66448df79fe95"
+        },
+        {
+          "path": "items/99nights/stew.png",
+          "size": 13530,
+          "sha256": "d3f9250272231415f5f662b91527c04acfd272bf5a4192c713f1f69522f1ca51"
+        },
+        {
+          "path": "items/99nights/strong_axe.png",
+          "size": 6854,
+          "sha256": "482aef3972e51ebb68a0227d05ca7506488013eb41e64398931f1817040a8d23"
+        },
+        {
+          "path": "items/99nights/strong_flashlight.png",
+          "size": 12447,
+          "sha256": "14ab05f8cf9cb21aa6c43b65c1fced11469a69fd1078369db65633008e2bf9ba"
+        },
+        {
+          "path": "items/99nights/stronghold_diamond_chest.png",
+          "size": 21071,
+          "sha256": "cc6d46db6cc99567dbd78ae76f27bc4365b5680fdeaa4d7d9c9b956c6a4d78a9"
+        },
+        {
+          "path": "items/99nights/tactical_shotgun.png",
+          "size": 27661,
+          "sha256": "95f02e447005b985dc0acb253d8412d5c98dad0cef941972e47b4eec24f07f5b"
+        },
+        {
+          "path": "items/99nights/thorn_body.png",
+          "size": 13123,
+          "sha256": "d2884372693e92ffcbd43cf12fd7d6a1ac458dbc7e688faf9454c0618e4e7bae"
+        },
+        {
+          "path": "items/99nights/tyre.png",
+          "size": 20823,
+          "sha256": "915e2530eec970ddec45f4a3643cdcf238ec09d77ebfe7a197c1c573e110cf6c"
+        },
+        {
+          "path": "items/99nights/ufo_component.png",
+          "size": 20102,
+          "sha256": "a68c7b48df1d6a71d3dc7c6ae053630b6ee78090b773f6a5f04ab822d5b6e714"
+        },
+        {
+          "path": "items/99nights/ufo_junk.png",
+          "size": 18345,
+          "sha256": "ac55879c6d87a69fe8fd1941a6804e4b68b773090bead14db6b4412142d82f5e"
+        },
+        {
+          "path": "items/99nights/volcanic_chest1.png",
+          "size": 20297,
+          "sha256": "e795d156a901896378effd16af0ff7aa6f0c24b2641472b814ceaf3886743a98"
+        },
+        {
+          "path": "items/99nights/volcanic_chest2.png",
+          "size": 21028,
+          "sha256": "05b9afcb11a6efca5148b5e1357f861aee35d8cf85ec5cae7d6ebc0e7898f3af"
+        },
+        {
+          "path": "items/99nights/washing_machine.png",
+          "size": 29777,
+          "sha256": "5eac784edc0459e49032104878516d216889447e0bffee875192c5c14e74da7e"
+        },
+        {
+          "path": "items/99nights/washingmachine.png",
+          "size": 29777,
+          "sha256": "5eac784edc0459e49032104878516d216889447e0bffee875192c5c14e74da7e"
+        },
+        {
+          "path": "items/99nights/wildfire.png",
+          "size": 9914,
+          "sha256": "61771490ee765d1d4bc8f380fff66a50fa9c1ff2c7262fa92e1cd0ce41f98629"
+        },
+        {
+          "path": "items/99nights/wolf_corpse.png",
+          "size": 10821,
+          "sha256": "5f5a6fb11bb8928434286f3e04ad90590ba204fe3950aed30a1cb3eade5f14d0"
+        },
+        {
+          "path": "items/99nights/wolf_pelt.png",
+          "size": 10703,
+          "sha256": "c046fc4a3c6ac285065dcda9fe618447dbace96a4383c63a9f6aeaa1753d2a19"
+        }
+      ],
+      "id": "items"
+    },
+    {
+      "file": "character/portrait.bin",
+      "size": 645874,
+      "sha256": "9d53530632e81d340dd9f816298a448e7f71d6247d240e768a84d81d59d7eff0",
+      "files": [
+        {
+          "path": "key_character/CharacterAtlas.png",
+          "size": 645874,
+          "sha256": "9d53530632e81d340dd9f816298a448e7f71d6247d240e768a84d81d59d7eff0"
+        }
+      ],
+      "id": "atlas"
+    },
+    {
+      "file": "character/key-01.bin",
+      "size": 4846773,
+      "sha256": "cb67564fccbac3b04770a5d2ade5ad197964a4e2675646fd82377127c504ea11",
+      "files": [
+        {
+          "path": "key_character/frames60/01.png",
+          "size": 871381,
+          "sha256": "e9ca4cd4b9e5fae6c8c87f44ca4cdd8b79e6bc73dd96cdbc8f735d8d61c8386e"
+        },
+        {
+          "path": "key_character/frames60/02.png",
+          "size": 832696,
+          "sha256": "21b7ac3ff530396f083292a2002833cd413d558eee17d787a22e5f17d5904210"
+        },
+        {
+          "path": "key_character/frames60/03.png",
+          "size": 715607,
+          "sha256": "e7c5b3bbff3600d91d92d40de1e252433acf0da79f55cf845dc289e1e9e85672"
+        },
+        {
+          "path": "key_character/frames60/04.png",
+          "size": 825040,
+          "sha256": "f9c66aeb7ef3b14974c3d8603c5cf2e52ace9131e376ffc42f53171d4c49e319"
+        },
+        {
+          "path": "key_character/frames60/05.png",
+          "size": 864200,
+          "sha256": "366ce451d95d94c20d61efc6077ccf27530169043778324904add6536cb77df9"
+        },
+        {
+          "path": "key_character/frames60/06.png",
+          "size": 737849,
+          "sha256": "5ee3df983bd31c8b1cdbca044339bcf4fcea894a8f895facd1e0a87dbd4002c4"
+        }
+      ],
+      "id": "frames60-1"
+    },
+    {
+      "file": "character/key-02.bin",
+      "size": 4502567,
+      "sha256": "6bc5c949f7f388b23f26338961078f68799769cf5a00d20842b8b059b088ca9e",
+      "files": [
+        {
+          "path": "key_character/frames60/07.png",
+          "size": 622026,
+          "sha256": "438b241032a8527863ee404e38fb1d880b6ba5ff92aab3fa7aac11c21fa99fd0"
+        },
+        {
+          "path": "key_character/frames60/08.png",
+          "size": 766618,
+          "sha256": "61145a4d9a00f3209e5e305b7de72402d8e6f41ab669029ec81187f52a5d05fd"
+        },
+        {
+          "path": "key_character/frames60/09.png",
+          "size": 833129,
+          "sha256": "1aa47d9c39f2caa9305faf18296ca2db6e28c2063ec1865dd580d67288c32ef2"
+        },
+        {
+          "path": "key_character/frames60/10.png",
+          "size": 801309,
+          "sha256": "a0a99a10b325c04707647a462e6cb936aa6fbddd92f8d9a80152ba7f9094e749"
+        },
+        {
+          "path": "key_character/frames60/11.png",
+          "size": 651636,
+          "sha256": "5ccecb73802f34600dff0a2e4d25a7b8c6a4f889ae58bde558f73b3dc5c08557"
+        },
+        {
+          "path": "key_character/frames60/12.png",
+          "size": 827849,
+          "sha256": "784e8e71c153c753470847aaaffda0ce34c9fdbd54c6b2a61b291b64375bb3ab"
+        }
+      ],
+      "id": "frames60-2"
+    },
+    {
+      "file": "character/key-03.bin",
+      "size": 4665269,
+      "sha256": "1e99e9728439628a9481f5ab7a6746e124fed56c40fb4074248439024f396463",
+      "files": [
+        {
+          "path": "key_character/frames60/13.png",
+          "size": 879942,
+          "sha256": "a275734fec093e5b6ca7c167569ef2de8f856395523cc68754ae2d58c9cfa35f"
+        },
+        {
+          "path": "key_character/frames60/14.png",
+          "size": 726672,
+          "sha256": "4b756143eae4e19fcae3d6ec7f39daa4f479902d31e282e0196645784f562835"
+        },
+        {
+          "path": "key_character/frames60/15.png",
+          "size": 691430,
+          "sha256": "3ca2c171dfac75ccd70451d54c3a1690a172211bc35d91b8c62b94dcd3fd02a1"
+        },
+        {
+          "path": "key_character/frames60/16.png",
+          "size": 749315,
+          "sha256": "ca8c7cc284ed76c88cd7342bc5a074797bedc755d4aafcca0377d7ac36f0baf0"
+        },
+        {
+          "path": "key_character/frames60/17.png",
+          "size": 798774,
+          "sha256": "cbf878ec8f13a0388f5553b0468317593ff60198923e6f866fa8ea5a00d29bb9"
+        },
+        {
+          "path": "key_character/frames60/18.png",
+          "size": 819136,
+          "sha256": "87f719c0ee5a3019ac35208bb8e2a8cc288e6f41149adcb95a59ec2dca72fd31"
+        }
+      ],
+      "id": "frames60-3"
+    },
+    {
+      "file": "character/key-04.bin",
+      "size": 4573338,
+      "sha256": "b0a7d51ecfbcf5aaf04bcc820f15aac4b7cc365291aa5ded9f76d31c6084c5e7",
+      "files": [
+        {
+          "path": "key_character/frames60/19.png",
+          "size": 732720,
+          "sha256": "8e3e7eb86d18f692fd8c00a1c091288cbbd20d20929b7bb11afb76d13535adca"
+        },
+        {
+          "path": "key_character/frames60/20.png",
+          "size": 754699,
+          "sha256": "80040269f7364799b40a19243f12f29e53d75fd7539c6ec723eee280fa3f6dc2"
+        },
+        {
+          "path": "key_character/frames60/21.png",
+          "size": 864510,
+          "sha256": "69a46a68faf7ff6a80fdd31e26b79688c7965e999c6bf652adb07e77e537287b"
+        },
+        {
+          "path": "key_character/frames60/22.png",
+          "size": 797812,
+          "sha256": "f784dc5548432078148632de7b42719be6c1c7f2d612b0f5b047d3879d590733"
+        },
+        {
+          "path": "key_character/frames60/23.png",
+          "size": 638952,
+          "sha256": "83ff8ebc2670a5137fb7f4ae4b88299fb7f18289602dae7a487deb7f450166e0"
+        },
+        {
+          "path": "key_character/frames60/24.png",
+          "size": 784645,
+          "sha256": "3fe1db0443e08f5e4de512638f97e3275679556921874ab1dedaac3c2450f665"
+        }
+      ],
+      "id": "frames60-4"
+    },
+    {
+      "file": "character/menu-01.bin",
+      "size": 6615338,
+      "sha256": "a2c232a03a178bf2609483948fadb7d37fcf13b2f9294a6204d2634e238e16af",
+      "files": [
+        {
+          "path": "key_character/midnight60/01.png",
+          "size": 1184868,
+          "sha256": "8463a1d2f6f20ac5c49947b242a8ec44a5a0234e10df438cac2ddc7afa7b3b16"
+        },
+        {
+          "path": "key_character/midnight60/02.png",
+          "size": 1132155,
+          "sha256": "2a6b92ec9bfe60bdf803eec6350ea782a32a94e39826af28d6cba5ff8f836dd8"
+        },
+        {
+          "path": "key_character/midnight60/03.png",
+          "size": 987786,
+          "sha256": "fc979c1a4e78be3ba5660df8248519d81690d25a21730c723d978b47be7e4bcc"
+        },
+        {
+          "path": "key_character/midnight60/04.png",
+          "size": 1127824,
+          "sha256": "bbbf734423468f373af90468d269fe97e0519eee8ef7ab6e4179dcce6301f8fd"
+        },
+        {
+          "path": "key_character/midnight60/05.png",
+          "size": 1167133,
+          "sha256": "82a0950a7a82ff075bb490eeab6c2364360fdc733df12b4a57b6147d02c9632b"
+        },
+        {
+          "path": "key_character/midnight60/06.png",
+          "size": 1015572,
+          "sha256": "c705aecd0ebd0355066845e9f3e250536606e6e97a6193e4532e5a7e5bd481cb"
+        }
+      ],
+      "id": "midnight60-1"
+    },
+    {
+      "file": "character/menu-02.bin",
+      "size": 6144205,
+      "sha256": "b8001f656562ce7379b314ca4bab2a85df97b6cdb3a1df14b52361ef678394d4",
+      "files": [
+        {
+          "path": "key_character/midnight60/07.png",
+          "size": 863757,
+          "sha256": "7876b9c59ff1ff2211a3a4f42124005de2f1cbc57a20021bed22ac97635d1e15"
+        },
+        {
+          "path": "key_character/midnight60/08.png",
+          "size": 1041811,
+          "sha256": "276b232af7f723f5d7cf47bbe08379d67cc0d632ca5bea83d3f937bee89fac4f"
+        },
+        {
+          "path": "key_character/midnight60/09.png",
+          "size": 1137716,
+          "sha256": "a9ce4f6df7434f3efa02bb5f12a93a4237a3676f64dd48de377f6a395350791b"
+        },
+        {
+          "path": "key_character/midnight60/10.png",
+          "size": 1093919,
+          "sha256": "e1f5f358c6c55201d29779ba948eb04fba9f1f5d6fd0765b389cca7d968df54e"
+        },
+        {
+          "path": "key_character/midnight60/11.png",
+          "size": 888418,
+          "sha256": "2b3b55092af682e86eaf1e9d83dba3904f6acc658dbb4cbfad5d9c79098a87e7"
+        },
+        {
+          "path": "key_character/midnight60/12.png",
+          "size": 1118584,
+          "sha256": "2154d8ecdd540e678966800ff16bd5b1eab6018c6b151223cb3209d82384e3b2"
+        }
+      ],
+      "id": "midnight60-2"
+    },
+    {
+      "file": "character/menu-03.bin",
+      "size": 6400258,
+      "sha256": "73538df4c93346d718338cc666a243490ae6363bbdc6c42270b946898cfb1241",
+      "files": [
+        {
+          "path": "key_character/midnight60/13.png",
+          "size": 1189016,
+          "sha256": "16a564d22b31ae598ad6613a941abcb4c5005b7ea03da1add8453d1102966bbc"
+        },
+        {
+          "path": "key_character/midnight60/14.png",
+          "size": 1005798,
+          "sha256": "9e5d9961e38274a200b2d98191fc6ae86b0e82c24aa836a43b0a4912975bc6a4"
+        },
+        {
+          "path": "key_character/midnight60/15.png",
+          "size": 965519,
+          "sha256": "af3689d4d7e31122ef650fe27c7e754314bb099c93dcaaea8263ec95523d5bab"
+        },
+        {
+          "path": "key_character/midnight60/16.png",
+          "size": 1034568,
+          "sha256": "de5310d1e2c446c54712345c23d3b534a0d80e2be852ca6ab46de866c9cfa684"
+        },
+        {
+          "path": "key_character/midnight60/17.png",
+          "size": 1093123,
+          "sha256": "4002ff7fdf0ac87d0a74bba7b0292173d7a58028b3b9c6340e841fde74fd7a62"
+        },
+        {
+          "path": "key_character/midnight60/18.png",
+          "size": 1112234,
+          "sha256": "f833bc70f9e038007a6056162fc736b8aea478901e67358460d54df085a4b574"
+        }
+      ],
+      "id": "midnight60-3"
+    },
+    {
+      "file": "character/menu-04.bin",
+      "size": 6285676,
+      "sha256": "9242aac549bd8bbf497c993942d24eac0c440056bc6352c30998622a39971609",
+      "files": [
+        {
+          "path": "key_character/midnight60/19.png",
+          "size": 1018331,
+          "sha256": "8ca13ba0413597701a714a0919c8d255389e9aa2f42653cac885a3284994f7ea"
+        },
+        {
+          "path": "key_character/midnight60/20.png",
+          "size": 1042835,
+          "sha256": "b7e29d6bbb16d95f5ad81af1f9761b4251de3d85293f94937f75064d54ca12e5"
+        },
+        {
+          "path": "key_character/midnight60/21.png",
+          "size": 1170421,
+          "sha256": "f4729ec3850aecdba3df415ac0be3f88780072b4a3bfc9b85a0c2aba64e998c0"
+        },
+        {
+          "path": "key_character/midnight60/22.png",
+          "size": 1084937,
+          "sha256": "9b50c9d17617540578f25fb1ec36a99e9d1439f8b572bd6c3c1284c68c53d83f"
+        },
+        {
+          "path": "key_character/midnight60/23.png",
+          "size": 888210,
+          "sha256": "0fdb2cb3bc6e47ac847757b1f5b86d2f98d47f2e80785c29a8a513ea7f9d3890"
+        },
+        {
+          "path": "key_character/midnight60/24.png",
+          "size": 1080942,
+          "sha256": "b6767e5c240208d1aa6990ded65bee87f6858f524f666c4ecc0cbb3e702b8f13"
+        }
+      ],
+      "id": "midnight60-4"
+    },
+    {
+      "file": "banners/scene-01.webm",
+      "size": 1543320,
+      "sha256": "0a4dcbcdc30e0a50e7ad1e776306001a1c609c28020648c9e140193071d40863",
+      "files": [
+        {
+          "path": "videos/scene-1.webm",
+          "size": 1543320,
+          "sha256": "0a4dcbcdc30e0a50e7ad1e776306001a1c609c28020648c9e140193071d40863"
+        }
+      ],
+      "id": "video-1"
+    },
+    {
+      "file": "banners/preview-01.bin",
+      "size": 1145621,
+      "sha256": "579ab62f1a5055c30947fb12c3cd5258f8770768de875104e9ad2df4b5835bdd",
+      "files": [
+        {
+          "path": "videos/scene-1-144-01.jpg",
+          "size": 117356,
+          "sha256": "df5942d24c2340eb2a250097263877e30200c680ced94760336ec68d5808d26f"
+        },
+        {
+          "path": "videos/scene-1-144-02.jpg",
+          "size": 117145,
+          "sha256": "321d4ba77d720ddc3b379f04244e69bad4379787bc5c1534f07508844b97a3d7"
+        },
+        {
+          "path": "videos/scene-1-144-03.jpg",
+          "size": 117797,
+          "sha256": "a138644966f5c2a7fa244739f7ca25738a02f4dc17d39eeb7604982e9bf48e84"
+        },
+        {
+          "path": "videos/scene-1-144-04.jpg",
+          "size": 117998,
+          "sha256": "4829e5aa6532336cb9bce3769e21a526792330b1ebe9c81e5d619aa419be019b"
+        },
+        {
+          "path": "videos/scene-1-144-05.jpg",
+          "size": 119263,
+          "sha256": "fbbe8b77cf06e67e83bab890c689c7ca5dffd43f0e0cfc998859681cfe47d14e"
+        },
+        {
+          "path": "videos/scene-1-144-06.jpg",
+          "size": 119855,
+          "sha256": "8aeb990aa7c18a553f9c5a8bc8cd36c21971d873dbfe51a519b092fb236761e7"
+        },
+        {
+          "path": "videos/scene-1-144-07.jpg",
+          "size": 118020,
+          "sha256": "feea4edf1f968d8b3e7ae8b904f5b63e2f1afcfa8cb65433339d811ed976eb27"
+        },
+        {
+          "path": "videos/scene-1-144-08.jpg",
+          "size": 119419,
+          "sha256": "feeea51a9ceb2a52294bb917cc3d7dec4272efa68371c17ff8fd55f32412f9b7"
+        },
+        {
+          "path": "videos/scene-1-144-09.jpg",
+          "size": 120089,
+          "sha256": "92e1ec3206a063e884d7a2f400dbf1c47f0c59e68f44d8012c717d503ef93bba"
+        },
+        {
+          "path": "videos/scene-1-144-10.jpg",
+          "size": 78679,
+          "sha256": "22ab514126f40dbb92242fc0d0c13675601069fc31295f05e342863598d31224"
+        }
+      ],
+      "id": "preview-1"
+    },
+    {
+      "file": "banners/scene-02.webm",
+      "size": 1048209,
+      "sha256": "623a4e539220215e51bb03240da7b1ca9c9e42c1396021e141f463b4051d341e",
+      "files": [
+        {
+          "path": "videos/scene-2.webm",
+          "size": 1048209,
+          "sha256": "623a4e539220215e51bb03240da7b1ca9c9e42c1396021e141f463b4051d341e"
+        }
+      ],
+      "id": "video-2"
+    },
+    {
+      "file": "banners/preview-02.bin",
+      "size": 876405,
+      "sha256": "15c12771b042d9d30ba576e50dc97b63fe271ba8cab02aa27e2436c05f5ba982",
+      "files": [
+        {
+          "path": "videos/scene-2-96-01.jpg",
+          "size": 139780,
+          "sha256": "63340efc0ece316efb47d5d7f17e9b743b00d78068a3958230865e7934b82884"
+        },
+        {
+          "path": "videos/scene-2-96-02.jpg",
+          "size": 131252,
+          "sha256": "187b14e055ceeec5c76138962d64a09b9daa1ca5511cbe6397d8be9cd092855d"
+        },
+        {
+          "path": "videos/scene-2-96-03.jpg",
+          "size": 136694,
+          "sha256": "6e42faf15e1ad4b536cc5581b7b32217e539ba951f9bd7d349f265361b7b2431"
+        },
+        {
+          "path": "videos/scene-2-96-04.jpg",
+          "size": 140293,
+          "sha256": "7076fca1f8abb60c5f97053041778a2c09ad0cd182a2714e857cb41f02bc2114"
+        },
+        {
+          "path": "videos/scene-2-96-05.jpg",
+          "size": 131330,
+          "sha256": "7ee76ad057ec90140cf0bb306b191d80d7aacb1256a6edd9fd1e8105a8065bc8"
+        },
+        {
+          "path": "videos/scene-2-96-06.jpg",
+          "size": 135399,
+          "sha256": "7fa511a2ca35e9c86938fb5aec605b8f630f02d79420e7ab239b7ad20b40dc9d"
+        },
+        {
+          "path": "videos/scene-2-96-07.jpg",
+          "size": 61657,
+          "sha256": "0f23d440e100d01215acad2a8be0f7065869a79b203045e11a5232e5bdc80905"
+        }
+      ],
+      "id": "preview-2"
+    },
+    {
+      "file": "banners/scene-03.webm",
+      "size": 678412,
+      "sha256": "4f3bdf27f272ab3c8b2bc1fef4757a5f7afb91315271c174e29b6bf674726359",
+      "files": [
+        {
+          "path": "videos/scene-3.webm",
+          "size": 678412,
+          "sha256": "4f3bdf27f272ab3c8b2bc1fef4757a5f7afb91315271c174e29b6bf674726359"
+        }
+      ],
+      "id": "video-3"
+    },
+    {
+      "file": "banners/preview-03.bin",
+      "size": 594841,
+      "sha256": "72e965dcf19f28071e02dfdbab68e73a3a1570b6b97600f0fdcf9cf90680e98d",
+      "files": [
+        {
+          "path": "videos/scene-3-59-01.jpg",
+          "size": 158610,
+          "sha256": "171cd7f7299132c9654ffd77bd0c651dd981d97575a3571aa0a99428c3ea26a0"
+        },
+        {
+          "path": "videos/scene-3-59-02.jpg",
+          "size": 135801,
+          "sha256": "8139475a0aeb10860b78e93f4d8c0c1270d39df816f5bd173531aed3deb7848a"
+        },
+        {
+          "path": "videos/scene-3-59-03.jpg",
+          "size": 152491,
+          "sha256": "be32aa310162e1b126bea69579a54e3f8d1586e91a87c05db79a984af22b3b80"
+        },
+        {
+          "path": "videos/scene-3-59-04.jpg",
+          "size": 147939,
+          "sha256": "d467cf8f33e4558146a8061ed23e3fe6d7679701ffa7bea0a97eaf45d3cb0392"
+        }
+      ],
+      "id": "preview-3"
+    },
+    {
+      "file": "banners/scene-04.webm",
+      "size": 1018909,
+      "sha256": "589062deffd9f65f52a772de6d823980933e2953500d714495af507d7d6a1945",
+      "files": [
+        {
+          "path": "videos/scene-4.webm",
+          "size": 1018909,
+          "sha256": "589062deffd9f65f52a772de6d823980933e2953500d714495af507d7d6a1945"
+        }
+      ],
+      "id": "video-4"
+    },
+    {
+      "file": "banners/preview-04.bin",
+      "size": 516819,
+      "sha256": "5617cf2f1b08b1e8e00f64ee9d85b27228ded6983e490569bbb3d3256e7cb09b",
+      "files": [
+        {
+          "path": "videos/scene-4-96-01.jpg",
+          "size": 80281,
+          "sha256": "4aeb210538cab0ee50afb3f5f8e158f6029a0696141d016567218c6937a035e9"
+        },
+        {
+          "path": "videos/scene-4-96-02.jpg",
+          "size": 80592,
+          "sha256": "1a3ed5087c868abc1a2efc98de47962bae0150d45e5a06b6d3f6ae10c48fb2ee"
+        },
+        {
+          "path": "videos/scene-4-96-03.jpg",
+          "size": 79729,
+          "sha256": "449bb0d317051f6c0a094b1f766b394f9dbe9ce83351f4af58ead7e024bb968b"
+        },
+        {
+          "path": "videos/scene-4-96-04.jpg",
+          "size": 80690,
+          "sha256": "9219366558bfee47efe4dadbb489fc4e2837e761c9ba8b8340d1aff942d27624"
+        },
+        {
+          "path": "videos/scene-4-96-05.jpg",
+          "size": 81333,
+          "sha256": "fbcd35356c4b9b8a09de1ae296e7051f1e6cc367bfc5332427f1c062d242bc5a"
+        },
+        {
+          "path": "videos/scene-4-96-06.jpg",
+          "size": 79421,
+          "sha256": "60a98381b1388962be6753559a8d4eb73450dd08d002b5e8b2528e4c1054361f"
+        },
+        {
+          "path": "videos/scene-4-96-07.jpg",
+          "size": 34773,
+          "sha256": "fb30ce0348ba841ab1f1ab9ccc7a80fbe340ff0ae0664c3de4dfd1de488eb49c"
+        }
+      ],
+      "id": "preview-4"
+    },
+    {
+      "file": "banners/posters.bin",
+      "size": 129866,
+      "sha256": "b95a0ad4ec83a0f8e5dbf9a46646b8be60d74888c40c008c651e21d7816f5095",
+      "files": [
+        {
+          "path": "videos/scene-1.jpg",
+          "size": 31956,
+          "sha256": "31808f57d5cbc08ac1f9c9bd79de206b07d3a535ed3f97ba804354785ab4ba20"
+        },
+        {
+          "path": "videos/scene-2.jpg",
+          "size": 40243,
+          "sha256": "e843cf564d6db98a183aeecca9f30a9b1f42e69219cd179cf22d37afada40903"
+        },
+        {
+          "path": "videos/scene-3.jpg",
+          "size": 37564,
+          "sha256": "a9c52e9f2cfa62d123c493362182814b11c6592501e3fb5013e0f974c905a313"
+        },
+        {
+          "path": "videos/scene-4.jpg",
+          "size": 20103,
+          "sha256": "ace5e316e9629b3b491bd770a60954632237bb77b7179ba16ede1722256c2977"
+        }
+      ],
+      "id": "posters"
+    }
+  ]
+}
